@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amelie's GCSE Revision Hub 📚</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    padding: 30px 20px;
+  }
+  h1 {
+    text-align: center;
+    color: white;
+    font-size: 2.4em;
+    font-weight: 800;
+    margin-bottom: 8px;
+    text-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  }
+  .subtitle {
+    text-align: center;
+    color: rgba(255,255,255,0.85);
+    font-size: 1.1em;
+    margin-bottom: 36px;
+  }
+  .section { margin-bottom: 32px; }
+  .section-title {
+    color: white;
+    font-size: 1.3em;
+    font-weight: 700;
+    margin-bottom: 14px;
+    padding-left: 4px;
+    border-left: 4px solid rgba(255,255,255,0.6);
+    padding-left: 12px;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 16px;
+  }
+  .card {
+    background: white;
+    border-radius: 16px;
+    padding: 22px 20px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.12);
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 28px rgba(0,0,0,0.18);
+  }
+  .icon {
+    font-size: 2.2em;
+    width: 52px;
+    height: 52px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+  .bio   { background: #d4edda; }
+  .chem  { background: #fff3cd; }
+  .phys  { background: #cce5ff; }
+  .hist  { background: #f8d7da; }
+  .lang  { background: #e2d9f3; }
+  .math  { background: #d1ecf1; }
+  .card-text h3 {
+    font-size: 1em;
+    font-weight: 700;
+    color: #2d2d2d;
+    line-height: 1.3;
+  }
+  .card-text p {
+    font-size: 0.8em;
+    color: #777;
+    margin-top: 3px;
+  }
+  footer {
+    text-align: center;
+    color: rgba(255,255,255,0.6);
+    font-size: 0.85em;
+    margin-top: 40px;
+  }
+</style>
+</head>
+<body>
+
+<h1>📚 Amelie's GCSE Revision Hub</h1>
+<p class="subtitle">Click any subject to start revising — good luck! 🌟</p>
+
+<div class="section">
+  <div class="section-title">🔬 Science</div>
+  <div class="grid">
+    <a class="card" href="AQA_Biology_Paper1_Quiz.html">
+      <div class="icon bio">🧬</div>
+      <div class="card-text"><h3>Biology Paper 1</h3><p>AQA — Cells, Organisation, Disease</p></div>
+    </a>
+    <a class="card" href="AQA_Biology_Paper2_Quiz.html">
+      <div class="icon bio">🌿</div>
+      <div class="card-text"><h3>Biology Paper 2</h3><p>AQA — Ecology, Inheritance, Evolution</p></div>
+    </a>
+    <a class="card" href="AQA_Chemistry_Paper1_Quiz.html">
+      <div class="icon chem">⚗️</div>
+      <div class="card-text"><h3>Chemistry Paper 1</h3><p>AQA — Atomic Structure, Bonding</p></div>
+    </a>
+    <a class="card" href="AQA_Chemistry_Paper2_Quiz.html">
+      <div class="icon chem">🧪</div>
+      <div class="card-text"><h3>Chemistry Paper 2</h3><p>AQA — Rates, Organic, Analysis</p></div>
+    </a>
+    <a class="card" href="AQA_Physics_Paper1_Quiz.html">
+      <div class="icon phys">⚡</div>
+      <div class="card-text"><h3>Physics Paper 1</h3><p>AQA — Energy, Electricity, Particles</p></div>
+    </a>
+    <a class="card" href="AQA_Physics_Paper2_Quiz.html">
+      <div class="icon phys">🚀</div>
+      <div class="card-text"><h3>Physics Paper 2</h3><p>AQA — Forces, Waves, Magnetism</p></div>
+    </a>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title">📜 History</div>
+  <div class="grid">
+    <a class="card" href="History_America_1840_1895.html">
+      <div class="icon hist">🤠</div>
+      <div class="card-text"><h3>America 1840–1895</h3><p>Migration, conflict & settlement</p></div>
+    </a>
+    <a class="card" href="History_Asia_Conflict.html">
+      <div class="icon hist">🌏</div>
+      <div class="card-text"><h3>Conflict in Asia</h3><p>Cold War era conflicts</p></div>
+    </a>
+    <a class="card" href="History_Britain_Health.html">
+      <div class="icon hist">🏥</div>
+      <div class="card-text"><h3>Britain: Health &amp; People</h3><p>Medieval to modern medicine</p></div>
+    </a>
+    <a class="card" href="History_Elizabethan_England.html">
+      <div class="icon hist">👑</div>
+      <div class="card-text"><h3>Elizabethan England</h3><p>1568–1603 society &amp; culture</p></div>
+    </a>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title">🌍 English &amp; Citizenship</div>
+  <div class="grid">
+    <a class="card" href="AQA_Vocab_Quiz.html">
+      <div class="icon lang">📖</div>
+      <div class="card-text"><h3>English Vocabulary</h3><p>AQA key terms &amp; definitions</p></div>
+    </a>
+    <a class="card" href="Life_in_Modern_Britain.html">
+      <div class="icon lang">🇬🇧</div>
+      <div class="card-text"><h3>Life in Modern Britain</h3><p>Identity, politics, media &amp; migration</p></div>
+    </a>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-title">🔢 Maths</div>
+  <div class="grid">
+    <a class="card" href="Maths_GCSE_Foundation.html">
+      <div class="icon math">➗</div>
+      <div class="card-text"><h3>Maths Foundation</h3><p>Edexcel — Core topics &amp; problem solving</p></div>
+    </a>
+  </div>
+</div>
+
+<footer>Made with ❤️ for Amelie's GCSEs</footer>
+</body>
+</html>
